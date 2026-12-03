@@ -208,4 +208,4 @@ This repository serves as the official landing page for Dawn Chorus. The softwar
 **Get the most recent version of Dawn Chorus today!**
 
 ---
-**Last updated:** 2026-12-02 12:51:05 UTC
+**Last updated:** 2026-12-03 15:35:00 UTC
